@@ -1,0 +1,8 @@
+LUXURYPETLANDIA V1.1 — revisión visual
+Abre index.html en Chrome o Edge o reemplaza los archivos de la raíz del repositorio GitHub Pages.
+
+La portada, avatar de Nicole, imágenes del blog y logo se incluyen en el HTML en WebP; no se incluye la fotografía personal original. El retrato y las escenas editoriales son generados con IA. Las imágenes de los 18 productos son referencias fotográficas comerciales externas, no dibujos. Se requiere Internet para cargarlas. El entorno de edición no tuvo acceso directo a los servidores de imágenes para descargar los archivos ni comprobar todas las cargas. Si alguna URL está bloqueada, el sitio muestra un mensaje en vez de un dibujo o imagen rota. Cada ficha conserva enlaces a la fuente comercial y a la fotografía. Algunas fotos representan una variante de la misma gama; se indica en su ficha. Antes de publicación comercial, obtén permiso de uso de los archivos originales, y confirma la variante exacta.
+
+El catálogo, carrito, navegación y datos ficticios se conservan. Se corrige el formato Medium Adult a 4 kg. El simulador no realiza pagos.
+
+Opcional: ejecutar preparar_fotos.py con Python 3 en un ordenador con Internet para intentar descargar las fotografías en archivos locales (no modifica las fuentes originales de verificación). Revisar el resultado y los derechos de uso antes de subir.

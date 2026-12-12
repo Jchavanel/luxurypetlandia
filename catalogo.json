@@ -1,0 +1,344 @@
+[
+  {
+    "id": "LP001",
+    "name": "Medium Adult",
+    "brand": "Royal Canin",
+    "cat": "Alimentación",
+    "animal": "Perros",
+    "price": 24.95,
+    "variant": "Alimento seco · formato demo 3 kg",
+    "desc": "Alimento completo para perros adultos de tamaño mediano. La ración debe adaptarse al peso y actividad del animal.",
+    "features": [
+      "Perros adultos de tamaño mediano",
+      "Alimento seco completo",
+      "Consultar ración en el envase"
+    ],
+    "url": "https://www.royalcanin.com/es/dogs/products/retail-products/medium-adult-3004/kibble",
+    "art": "bag",
+    "color": "#b4413e",
+    "stock": 12
+  },
+  {
+    "id": "LP002",
+    "name": "Mini Adult",
+    "brand": "Royal Canin",
+    "cat": "Alimentación",
+    "animal": "Perros",
+    "price": 22.9,
+    "variant": "Alimento seco · formato demo 2 kg",
+    "desc": "Alimento completo diseñado para perros adultos de tamaño pequeño.",
+    "features": [
+      "Perros adultos de tamaño pequeño",
+      "Alimento seco",
+      "Conservar en lugar fresco y seco"
+    ],
+    "url": "https://www.royalcanin.com/es/dogs/products/retail-products/mini-adult-3001",
+    "art": "bag",
+    "color": "#ae4141",
+    "stock": 12
+  },
+  {
+    "id": "LP003",
+    "name": "Sterilised 37",
+    "brand": "Royal Canin",
+    "cat": "Alimentación",
+    "animal": "Gatos",
+    "price": 28.5,
+    "variant": "Alimento seco · formato demo 2 kg",
+    "desc": "Alimento para gatos adultos esterilizados, con contenido moderado de grasa.",
+    "features": [
+      "Gatos adultos esterilizados",
+      "Alimento seco",
+      "Ajustar ración al peso"
+    ],
+    "url": "https://www.royalcanin.com/es/cats/products/retail-products/--2537",
+    "art": "bag",
+    "color": "#bb796b",
+    "stock": 12
+  },
+  {
+    "id": "LP004",
+    "name": "Fit 32",
+    "brand": "Royal Canin",
+    "cat": "Alimentación",
+    "animal": "Gatos",
+    "price": 26.9,
+    "variant": "Alimento seco · formato demo 2 kg",
+    "desc": "Alimento completo para gatos adultos, concebido para cubrir sus necesidades nutricionales.",
+    "features": [
+      "Gatos adultos",
+      "Alimento seco",
+      "Seguir instrucciones del fabricante"
+    ],
+    "url": "https://www.royalcanin.com/es/cats/products/retail-products/fit-32-2520",
+    "art": "bag",
+    "color": "#b8a05f",
+    "stock": 12
+  },
+  {
+    "id": "LP005",
+    "name": "KONG Classic",
+    "brand": "KONG",
+    "cat": "Juguetes",
+    "animal": "Perros",
+    "price": 15.99,
+    "variant": "Talla M · rojo",
+    "desc": "Juguete de caucho natural que puede rellenarse con premios para estimular el juego.",
+    "features": [
+      "Caucho natural",
+      "Rellenable",
+      "Elegir talla y supervisar el uso"
+    ],
+    "url": "https://www.kongcompany.com/kong-classic/",
+    "art": "kong",
+    "color": "#ac302f",
+    "stock": 12
+  },
+  {
+    "id": "LP006",
+    "name": "KONG Extreme",
+    "brand": "KONG",
+    "cat": "Juguetes",
+    "animal": "Perros",
+    "price": 19.95,
+    "variant": "Talla M · negro",
+    "desc": "Juguete de la gama Extreme para perros con mordida intensa.",
+    "features": [
+      "Caucho de alta resistencia de la gama Extreme",
+      "Juego supervisado",
+      "Revisar desgaste"
+    ],
+    "url": "https://www.kongcompany.com/kong/",
+    "art": "kong",
+    "color": "#373a39",
+    "stock": 12
+  },
+  {
+    "id": "LP007",
+    "name": "KONG Puppy",
+    "brand": "KONG",
+    "cat": "Juguetes",
+    "animal": "Perros",
+    "price": 13.5,
+    "variant": "Talla S · azul",
+    "desc": "Juguete de la gama Puppy pensado para la etapa de cachorro.",
+    "features": [
+      "Gama específica para cachorros",
+      "Rellenable",
+      "Seleccionar talla adecuada"
+    ],
+    "url": "https://www.kongcompany.com/faq/",
+    "art": "kong",
+    "color": "#87a7be",
+    "stock": 12
+  },
+  {
+    "id": "LP008",
+    "name": "Arnés Premium",
+    "brand": "TRIXIE",
+    "cat": "Accesorios",
+    "animal": "Perros",
+    "price": 23.95,
+    "variant": "L–XL · avellana",
+    "desc": "Arnés de la colección Premium para paseos. Comprueba el perímetro antes de elegir talla.",
+    "features": [
+      "75–120 cm de perímetro",
+      "Cinta de 25 mm",
+      "Color avellana"
+    ],
+    "url": "https://www.trixie.es/Arnes-Premium-2",
+    "art": "harness",
+    "color": "#9a6849",
+    "stock": 12
+  },
+  {
+    "id": "LP009",
+    "name": "Comedero de acero inoxidable",
+    "brand": "TRIXIE",
+    "cat": "Accesorios",
+    "animal": "Ambos",
+    "price": 7.95,
+    "variant": "2,0 l · Ø 20 cm",
+    "desc": "Comedero de acero inoxidable para agua o alimento.",
+    "features": [
+      "Acero inoxidable",
+      "Capacidad 2 litros",
+      "Diámetro 20 cm"
+    ],
+    "url": "https://www.trixie.es/Comedero-Acero-Inoxidable-14",
+    "art": "bowl",
+    "color": "#a4a9a7",
+    "stock": 12
+  },
+  {
+    "id": "LP010",
+    "name": "Comedero con anillo de caucho",
+    "brand": "TRIXIE",
+    "cat": "Accesorios",
+    "animal": "Perros",
+    "price": 11.9,
+    "variant": "2,7 l · Ø 32 cm",
+    "desc": "Comedero de acero inoxidable con anillo de caucho en la base.",
+    "features": [
+      "Capacidad 2,7 litros",
+      "Diámetro 32 cm",
+      "Anillo de caucho"
+    ],
+    "url": "https://www.trixie.es/Comedero-Acero-Inoxidable-1",
+    "art": "bowl",
+    "color": "#777d7a",
+    "stock": 12
+  },
+  {
+    "id": "LP011",
+    "name": "Cama Talis",
+    "brand": "TRIXIE",
+    "cat": "Descanso",
+    "animal": "Perros",
+    "price": 59.9,
+    "variant": "100 × 70 cm · menta",
+    "desc": "Cama de descanso de la gama Talis, de tamaño amplio para el rincón de tu perro.",
+    "features": [
+      "100 × 70 cm",
+      "Color menta",
+      "Seguir etiqueta de limpieza"
+    ],
+    "url": "https://www.trixie.es/Cama-Talis-1",
+    "art": "bed",
+    "color": "#8da99e",
+    "stock": 12
+  },
+  {
+    "id": "LP012",
+    "name": "Cama Talis Compact",
+    "brand": "TRIXIE",
+    "cat": "Descanso",
+    "animal": "Perros",
+    "price": 39.9,
+    "variant": "60 × 50 cm · azul",
+    "desc": "Variante de cama Talis para espacios más pequeños.",
+    "features": [
+      "60 × 50 cm",
+      "Color azul",
+      "Medir al animal antes de comprar"
+    ],
+    "url": "https://www.trixie.es/Cama-Talis-4",
+    "art": "bed",
+    "color": "#7890a0",
+    "stock": 12
+  },
+  {
+    "id": "LP013",
+    "name": "Poste rascador Baza",
+    "brand": "TRIXIE",
+    "cat": "Juguetes",
+    "animal": "Gatos",
+    "price": 39.95,
+    "variant": "50 cm · crema",
+    "desc": "Rascador para gatos que ofrece una superficie dedicada al rascado.",
+    "features": [
+      "Altura 50 cm",
+      "Color crema",
+      "Colocar sobre suelo estable"
+    ],
+    "url": "https://www.trixie.es/MARCAS/Trixie/Gatos/Rascadores/Postes-Rascadores",
+    "art": "scratch",
+    "color": "#c6ad88",
+    "stock": 12
+  },
+  {
+    "id": "LP014",
+    "name": "Transportín Capri 1",
+    "brand": "TRIXIE",
+    "cat": "Transporte",
+    "animal": "Ambos",
+    "price": 27.95,
+    "variant": "XS · gris claro/amarillo",
+    "desc": "Transportín para animales pequeños. Comprueba que las dimensiones permiten una postura cómoda.",
+    "features": [
+      "32 × 31 × 48 cm",
+      "Peso 1,2 kg",
+      "Gris claro y amarillo"
+    ],
+    "url": "https://www.trixie.es/Transportin-Capri-1-2",
+    "art": "carrier",
+    "color": "#c9a34d",
+    "stock": 12
+  },
+  {
+    "id": "LP015",
+    "name": "Champú Neutro",
+    "brand": "TRIXIE",
+    "cat": "Higiene y cuidado",
+    "animal": "Perros",
+    "price": 7.5,
+    "variant": "250 ml",
+    "desc": "Champú neutro para el cuidado habitual del pelaje. Utilizar según el etiquetado.",
+    "features": [
+      "Formato 250 ml",
+      "Uso externo",
+      "Evitar contacto con ojos"
+    ],
+    "url": "https://www.trixie.es/Neutral-Shampoo",
+    "art": "bottle",
+    "color": "#b8a185",
+    "stock": 12
+  },
+  {
+    "id": "LP016",
+    "name": "Carda blanda de madera",
+    "brand": "TRIXIE",
+    "cat": "Higiene y cuidado",
+    "animal": "Perros",
+    "price": 10.95,
+    "variant": "10 × 18 cm",
+    "desc": "Carda de una cara con mango de madera para el cepillado.",
+    "features": [
+      "10 × 18 cm",
+      "Mango de madera",
+      "Una cara de cepillado"
+    ],
+    "url": "https://www.trixie.es/Cepillo-Suave",
+    "art": "brush",
+    "color": "#a67b52",
+    "stock": 12
+  },
+  {
+    "id": "LP017",
+    "name": "FURminator Perro XS",
+    "brand": "FURminator",
+    "cat": "Higiene y cuidado",
+    "animal": "Perros",
+    "price": 29.95,
+    "variant": "XS · pelo largo",
+    "desc": "Herramienta para retirar pelo suelto del subpelo de perros de talla miniatura y pelo largo.",
+    "features": [
+      "Talla XS",
+      "Pelo largo",
+      "Seguir instrucciones de uso"
+    ],
+    "url": "https://www.furminator.net/es-es/todos-los-productos",
+    "art": "brush",
+    "color": "#7c9d76",
+    "stock": 12
+  },
+  {
+    "id": "LP018",
+    "name": "FURminator Gato S",
+    "brand": "FURminator",
+    "cat": "Higiene y cuidado",
+    "animal": "Gatos",
+    "price": 29.95,
+    "variant": "S · pelo largo",
+    "desc": "Herramienta de deslanado para gatos pequeños de pelo largo.",
+    "features": [
+      "Talla S",
+      "Pelo largo",
+      "No aplicar sobre piel irritada"
+    ],
+    "url": "https://www.furminator.net/es-es/todos-los-productos",
+    "art": "brush",
+    "color": "#9b7bb0",
+    "stock": 0
+  }
+]

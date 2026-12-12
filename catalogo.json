@@ -6,7 +6,7 @@
     "cat": "Alimentación",
     "animal": "Perros",
     "price": 24.95,
-    "variant": "Alimento seco · formato demo 4 kg",
+    "variant": "Alimento seco · formato 4 kg",
     "desc": "Alimento completo para perros adultos de tamaño mediano. La ración debe adaptarse al peso y actividad del animal.",
     "features": [
       "Perros adultos de tamaño mediano",
@@ -19,7 +19,7 @@
       "assets/productos/lp001.webp",
       "assets/productos/lp001-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -33,7 +33,7 @@
     "cat": "Alimentación",
     "animal": "Perros",
     "price": 22.9,
-    "variant": "Alimento seco · formato demo 2 kg",
+    "variant": "Alimento seco · formato 2 kg",
     "desc": "Alimento completo diseñado para perros adultos de tamaño pequeño.",
     "features": [
       "Perros adultos de tamaño pequeño",
@@ -46,7 +46,7 @@
       "assets/productos/lp002.webp",
       "assets/productos/lp002-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -60,7 +60,7 @@
     "cat": "Alimentación",
     "animal": "Gatos",
     "price": 28.5,
-    "variant": "Alimento seco · formato demo 2 kg",
+    "variant": "Alimento seco · formato 2 kg",
     "desc": "Alimento para gatos adultos esterilizados, con contenido moderado de grasa.",
     "features": [
       "Gatos adultos esterilizados",
@@ -73,7 +73,7 @@
       "assets/productos/lp003.webp",
       "assets/productos/lp003-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -87,7 +87,7 @@
     "cat": "Alimentación",
     "animal": "Gatos",
     "price": 26.9,
-    "variant": "Alimento seco · formato demo 2 kg",
+    "variant": "Alimento seco · formato 2 kg",
     "desc": "Alimento completo para gatos adultos, concebido para cubrir sus necesidades nutricionales.",
     "features": [
       "Gatos adultos",
@@ -100,7 +100,7 @@
       "assets/productos/lp004.webp",
       "assets/productos/lp004-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -127,7 +127,7 @@
       "assets/productos/lp005.webp",
       "assets/productos/lp005-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -154,7 +154,7 @@
       "assets/productos/lp006.webp",
       "assets/productos/lp006-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -181,7 +181,7 @@
       "assets/productos/lp007.webp",
       "assets/productos/lp007-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -208,7 +208,7 @@
       "assets/productos/lp008.webp",
       "assets/productos/lp008-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -235,7 +235,7 @@
       "assets/productos/lp009.webp",
       "assets/productos/lp009-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -262,7 +262,7 @@
       "assets/productos/lp010.webp",
       "assets/productos/lp010-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -289,7 +289,7 @@
       "assets/productos/lp011.webp",
       "assets/productos/lp011-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -316,7 +316,7 @@
       "assets/productos/lp012.webp",
       "assets/productos/lp012-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -343,7 +343,7 @@
       "assets/productos/lp013.webp",
       "assets/productos/lp013-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -370,7 +370,7 @@
       "assets/productos/lp014.webp",
       "assets/productos/lp014-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -397,7 +397,7 @@
       "assets/productos/lp015.webp",
       "assets/productos/lp015-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -424,7 +424,7 @@
       "assets/productos/lp016.webp",
       "assets/productos/lp016-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -451,7 +451,7 @@
       "assets/productos/lp017.webp",
       "assets/productos/lp017-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",
@@ -478,7 +478,7 @@
       "assets/productos/lp018.webp",
       "assets/productos/lp018-detalle.webp"
     ],
-    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoNote": "Imagen generada digitalmente, de carácter orientativo. El envase, las dimensiones y los colores pueden variar respecto al producto del fabricante. La segunda vista muestra un detalle ampliado.",
     "photoType": "generated",
     "photoViews": [
       "Vista general",

@@ -16,13 +16,14 @@
     "url": "https://www.royalcanin.com/es/dogs/products/retail-products/medium-adult-3004/kibble",
     "stock": 12,
     "photos": [
-      "https://www.habitatpets.com.au/cdn/shop/files/Royal-Canin-Dog-Medium-Adult-Dry-Food-4kg_1400x.jpg?v=1743748729",
-      "https://cdn.royalcanin-weshare-online.io/LD_NvYcBRYZmsWpck_yD/v7/secondary-image-00030111517463-a7n1-jpg"
+      "assets/productos/lp001.webp",
+      "assets/productos/lp001-detalle.webp"
     ],
-    "photoNote": "Formato de 4 kg según catálogo del fabricante; el reverso puede corresponder a otro mercado.",
-    "photoSources": [
-      "https://www.habitatpets.com.au/cdn/shop/files/Royal-Canin-Dog-Medium-Adult-Dry-Food-4kg_1400x.jpg?v=1743748729",
-      "https://cdn.royalcanin-weshare-online.io/LD_NvYcBRYZmsWpck_yD/v7/secondary-image-00030111517463-a7n1-jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -42,11 +43,14 @@
     "url": "https://www.royalcanin.com/es/dogs/products/retail-products/mini-adult-3001",
     "stock": 12,
     "photos": [
-      "https://petville.al/cdn/img/products/4685/royal-canin-mini-adult-2kg-6a06f0b7e1f36.png?height=800&v=1778839735&width=800"
+      "assets/productos/lp002.webp",
+      "assets/productos/lp002-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://petville.al/cdn/img/products/4685/royal-canin-mini-adult-2kg-6a06f0b7e1f36.png?height=800&v=1778839735&width=800"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -66,11 +70,14 @@
     "url": "https://www.royalcanin.com/es/cats/products/retail-products/--2537",
     "stock": 12,
     "photos": [
-      "https://petcom.shop/storage/photos/1/a%20dry%20cat/WhatsApp%20Image%202025-06-06%20at%208.20.33%20AM.jpeg"
+      "assets/productos/lp003.webp",
+      "assets/productos/lp003-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://petcom.shop/storage/photos/1/a%20dry%20cat/WhatsApp%20Image%202025-06-06%20at%208.20.33%20AM.jpeg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -90,13 +97,14 @@
     "url": "https://www.royalcanin.com/es/cats/products/retail-products/fit-32-2520",
     "stock": 12,
     "photos": [
-      "https://animalzone.tn/4199-large_default/royal-canin-fit32-2kg.webp",
-      "https://cdnpublic.budgetpetproducts.com.au/products_pictures/2023/08/29/6498947f-07ee-4404-a2cb-0e13e0d7be06.jpg"
+      "assets/productos/lp004.webp",
+      "assets/productos/lp004-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://animalzone.tn/4199-large_default/royal-canin-fit32-2kg.webp",
-      "https://cdnpublic.budgetpetproducts.com.au/products_pictures/2023/08/29/6498947f-07ee-4404-a2cb-0e13e0d7be06.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -116,13 +124,14 @@
     "url": "https://www.kongcompany.com/kong-classic/",
     "stock": 12,
     "photos": [
-      "https://petplanet.co.uk/cdn/shop/files/99_kong_classic_red_toy_3000_x_3000_1534952682_d51d53_452a7b9a-5221-4086-8d56-56a20d1f233b.jpg?v=1755758152",
-      "https://i5.walmartimages.com/asr/ebb6a44f-aed4-47e2-93c2-f5a26dab68c5.316ae5e89b6b10be42d6093d792fac41.png?odnBg=FFFFFF&odnHeight=2000&odnWidth=2000"
+      "assets/productos/lp005.webp",
+      "assets/productos/lp005-detalle.webp"
     ],
-    "photoNote": "La foto sin envase representa la gama Classic; el envase corresponde a talla M.",
-    "photoSources": [
-      "https://petplanet.co.uk/cdn/shop/files/99_kong_classic_red_toy_3000_x_3000_1534952682_d51d53_452a7b9a-5221-4086-8d56-56a20d1f233b.jpg?v=1755758152",
-      "https://i5.walmartimages.com/asr/ebb6a44f-aed4-47e2-93c2-f5a26dab68c5.316ae5e89b6b10be42d6093d792fac41.png?odnBg=FFFFFF&odnHeight=2000&odnWidth=2000"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -142,13 +151,14 @@
     "url": "https://www.kongcompany.com/kong/",
     "stock": 12,
     "photos": [
-      "https://i5.walmartimages.com/seo/KONG-Extreme-Durable-Rubber-Dog-Toy-Medium-Black_14473fc2-d22b-43f5-9ec3-a5ae8e527faf.22d8368d6403df10aa8f88c57a7fe85e.jpeg",
-      "https://veterinariaalem.uy/cdn/shop/files/Juguete_Kong_Extreme_M.jpg?v=1756738027&width=1920"
+      "assets/productos/lp006.webp",
+      "assets/productos/lp006-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://i5.walmartimages.com/seo/KONG-Extreme-Durable-Rubber-Dog-Toy-Medium-Black_14473fc2-d22b-43f5-9ec3-a5ae8e527faf.22d8368d6403df10aa8f88c57a7fe85e.jpeg",
-      "https://veterinariaalem.uy/cdn/shop/files/Juguete_Kong_Extreme_M.jpg?v=1756738027&width=1920"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -168,11 +178,14 @@
     "url": "https://www.kongcompany.com/faq/",
     "stock": 12,
     "photos": [
-      "https://media-chadog.lundimatin.biz/images/1980x1980/606773.jpg"
+      "assets/productos/lp007.webp",
+      "assets/productos/lp007-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://media-chadog.lundimatin.biz/images/1980x1980/606773.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -192,11 +205,14 @@
     "url": "https://www.trixie.es/Arnes-Premium-2",
     "stock": 12,
     "photos": [
-      "https://cdn.idealo.com/folder/Product/202440/2/202440274/s1_produktbild_max/trixie-premium-nylon-geschirr-s-m-baselnuss-203326.jpg"
+      "assets/productos/lp008.webp",
+      "assets/productos/lp008-detalle.webp"
     ],
-    "photoNote": "Imagen de la misma gama y color, de talla S–M; la ficha corresponde a L–XL.",
-    "photoSources": [
-      "https://cdn.idealo.com/folder/Product/202440/2/202440274/s1_produktbild_max/trixie-premium-nylon-geschirr-s-m-baselnuss-203326.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -216,11 +232,14 @@
     "url": "https://www.trixie.es/Stainless-Steel-Bowl-13",
     "stock": 12,
     "photos": [
-      "https://images.kaina24.lt/7625/95/dubenelis-trixie-nerudijancio-plieno-1-8-l-20-cm-1.jpg"
+      "assets/productos/lp009.webp",
+      "assets/productos/lp009-detalle.webp"
     ],
-    "photoNote": "Imagen orientativa de comedero de 1,8 l / 20 cm; la ficha indica 2 l.",
-    "photoSources": [
-      "https://images.kaina24.lt/7625/95/dubenelis-trixie-nerudijancio-plieno-1-8-l-20-cm-1.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -240,11 +259,14 @@
     "url": "https://www.trixie.es/Comedero-Acero-Inoxidable-1",
     "stock": 12,
     "photos": [
-      "https://cdn1.interspar.at/cachableservlets/articleImage.dam/at/2020005626355/dt_zoom.jpg"
+      "assets/productos/lp010.webp",
+      "assets/productos/lp010-detalle.webp"
     ],
-    "photoNote": "Imagen de la gama; capacidad exacta del ejemplar fotografiado no confirmada.",
-    "photoSources": [
-      "https://cdn1.interspar.at/cachableservlets/articleImage.dam/at/2020005626355/dt_zoom.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -264,11 +286,14 @@
     "url": "https://www.trixie.es/Cama-Talis-1",
     "stock": 12,
     "photos": [
-      "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/cf/fb/56/61/6156fbcfa945e9227e0c5225/images/76/55/5b/65/655b557664324c4caa68c103/5418728_1.jpg"
+      "assets/productos/lp011.webp",
+      "assets/productos/lp011-detalle.webp"
     ],
-    "photoNote": "Imagen de la gama Talis menta; tamaño del ejemplar fotografiado no confirmado.",
-    "photoSources": [
-      "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/cf/fb/56/61/6156fbcfa945e9227e0c5225/images/76/55/5b/65/655b557664324c4caa68c103/5418728_1.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -288,11 +313,14 @@
     "url": "https://www.trixie.es/Cama-Talis-4",
     "stock": 12,
     "photos": [
-      "https://media.tiierisch.de/large/t/trixie-hundebett-talis-1655277658.jpg"
+      "assets/productos/lp012.webp",
+      "assets/productos/lp012-detalle.webp"
     ],
-    "photoNote": "Imagen de la gama Talis azul; tamaño del ejemplar fotografiado no confirmado.",
-    "photoSources": [
-      "https://media.tiierisch.de/large/t/trixie-hundebett-talis-1655277658.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -312,13 +340,14 @@
     "url": "https://www.trixie.es/Baza-Scratching-Post",
     "stock": 12,
     "photos": [
-      "https://cdn.idealo.com/folder/Product/1877/0/1877088/s1_produktbild_max_7/trixie-kratzbaum-baza-beige.jpg",
-      "https://images-na.ssl-images-amazon.com/images/I/41tOSFMGSKL.jpg"
+      "assets/productos/lp013.webp",
+      "assets/productos/lp013-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://cdn.idealo.com/folder/Product/1877/0/1877088/s1_produktbild_max_7/trixie-kratzbaum-baza-beige.jpg",
-      "https://images-na.ssl-images-amazon.com/images/I/41tOSFMGSKL.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -338,13 +367,14 @@
     "url": "https://www.trixie.es/Transportin-Capri-1-2",
     "stock": 12,
     "photos": [
-      "https://www.trixie.es/WebRoot/StoreWeb/Shops/Trixie/60AE/1A15/6A7B/A9F9/1B77/0A6E/0E02/F60D/PHO_PRO_CLIP_39816-2.jpg",
-      "https://www.trixie.es/WebRoot/StoreWeb/Shops/Trixie/60AE/1A15/6A7B/A9F9/1B77/0A6E/0E02/F60D/PHO_PRO_CLIP_39816-3.jpg"
+      "assets/productos/lp014.webp",
+      "assets/productos/lp014-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://www.trixie.es/WebRoot/StoreWeb/Shops/Trixie/60AE/1A15/6A7B/A9F9/1B77/0A6E/0E02/F60D/PHO_PRO_CLIP_39816-2.jpg",
-      "https://www.trixie.es/WebRoot/StoreWeb/Shops/Trixie/60AE/1A15/6A7B/A9F9/1B77/0A6E/0E02/F60D/PHO_PRO_CLIP_39816-3.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -364,11 +394,14 @@
     "url": "https://www.trixie.es/Neutral-Shampoo",
     "stock": 12,
     "photos": [
-      "https://www.zooservice.it/4198-large_default/shampoo-neutro-cani-e-gatti-250ml-tx2907.jpg"
+      "assets/productos/lp015.webp",
+      "assets/productos/lp015-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://www.zooservice.it/4198-large_default/shampoo-neutro-cani-e-gatti-250ml-tx2907.jpg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -388,11 +421,14 @@
     "url": "https://www.trixie.es/27184",
     "stock": 12,
     "photos": [
-      "https://cdn.27.ua/799/62/cd/90829_29.jpeg"
+      "assets/productos/lp016.webp",
+      "assets/productos/lp016-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://cdn.27.ua/799/62/cd/90829_29.jpeg"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -412,11 +448,14 @@
     "url": "https://www.furminator.net/es-es/todos-los-productos",
     "stock": 12,
     "photos": [
-      "https://cdn11.bigcommerce.com/s-n6ynrx6s4d/images/stencil/1280x1280/products/1881/4041/small_dog_long__47910.1648240645.jpg?c=1"
+      "assets/productos/lp017.webp",
+      "assets/productos/lp017-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://cdn11.bigcommerce.com/s-n6ynrx6s4d/images/stencil/1280x1280/products/1881/4041/small_dog_long__47910.1648240645.jpg?c=1"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   },
   {
@@ -436,11 +475,14 @@
     "url": "https://www.furminator.net/es-es/todos-los-productos",
     "stock": 0,
     "photos": [
-      "https://media.e.leclerc/4048422141228_1?fit=fit&fmt=pjpeg&hei=450&op_sharpen=1&qlt=85&resmode=bilin&trim=0.5&wid=450"
+      "assets/productos/lp018.webp",
+      "assets/productos/lp018-detalle.webp"
     ],
-    "photoNote": "Fotografía comercial de referencia. El diseño del envase puede variar.",
-    "photoSources": [
-      "https://media.e.leclerc/4048422141228_1?fit=fit&fmt=pjpeg&hei=450&op_sharpen=1&qlt=85&resmode=bilin&trim=0.5&wid=450"
+    "photoNote": "Representación generada mediante IA para el prototipo. El envase, las dimensiones, los colores y otros detalles pueden diferir del producto real. La segunda imagen es una ampliación de la misma representación.",
+    "photoType": "generated",
+    "photoViews": [
+      "Vista general",
+      "Detalle ampliado"
     ]
   }
 ]

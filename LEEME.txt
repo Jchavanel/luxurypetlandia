@@ -1,8 +1,9 @@
-LUXURYPETLANDIA V1.1 — revisión visual
-Abre index.html en Chrome o Edge o reemplaza los archivos de la raíz del repositorio GitHub Pages.
+LuxuryPetlandia V1.2 — prototipo de presentación
 
-La portada, avatar de Nicole, imágenes del blog y logo se incluyen en el HTML en WebP; no se incluye la fotografía personal original. El retrato y las escenas editoriales son generados con IA. Las imágenes de los 18 productos son referencias fotográficas comerciales externas, no dibujos. Se requiere Internet para cargarlas. El entorno de edición no tuvo acceso directo a los servidores de imágenes para descargar los archivos ni comprobar todas las cargas. Si alguna URL está bloqueada, el sitio muestra un mensaje en vez de un dibujo o imagen rota. Cada ficha conserva enlaces a la fuente comercial y a la fotografía. Algunas fotos representan una variante de la misma gama; se indica en su ficha. Antes de publicación comercial, obtén permiso de uso de los archivos originales, y confirma la variante exacta.
+Abrir index.html desde la carpeta descomprimida, conservando assets/ junto al HTML. Para GitHub Pages subir TODOS los archivos y carpetas a la raíz del repositorio (incluido .nojekyll) y publicar main / root. No necesita compilación ni servidor para el recorrido simulado.
 
-El catálogo, carrito, navegación y datos ficticios se conservan. Se corrige el formato Medium Adult a 4 kg. El simulador no realiza pagos.
+18 productos con dos imágenes locales cada uno (vista general y detalle ampliado de la misma imagen). Imágenes de estilo fotográfico generadas por IA: no son fotografías oficiales y no representan con exactitud garantizada envases ni especificaciones. Se mantienen los enlaces comerciales de referencia de la V1.1. El retrato de Nicole es una ilustración generada y extraída de una composición, no su fotografía. La fotografía personal original no se incluye.
 
-Opcional: ejecutar preparar_fotos.py con Python 3 en un ordenador con Internet para intentar descargar las fotografías en archivos locales (no modifica las fuentes originales de verificación). Revisar el resultado y los derechos de uso antes de subir.
+Las imágenes del sitio están en assets/ en WebP; los iconos y mapa de muestra están en SVG. El mapa interactivo externo solo se solicita si se activa expresamente. Los enlaces a fuentes comerciales, legales y mapa pueden necesitar conexión.
+
+Los datos de contacto, opiniones, precios, stock y condiciones son ficticios. El pago, envío y contacto son simulados. Las políticas legales son modelos provisionales; revisar antes de uso comercial.

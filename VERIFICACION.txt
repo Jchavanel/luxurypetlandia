@@ -1,0 +1,7 @@
+V1.2 — comprobaciones
+
+42 archivos WebP verificados mediante decodificación: 36 imágenes de catálogo (18 principales, 18 ampliaciones), 6 imágenes corporativas/editoriales. 1 SVG de respaldo local. Todas las rutas de imágenes referenciadas existen dentro del proyecto.
+
+Prueba Chromium de la vista autónoma con exactamente los mismos recursos incorporados: 404 comprobaciones de imágenes en inicio, catálogo, las 18 fichas y galerías, carrito, envío/pago, sobre nosotros, contacto, FAQ, políticas, blog y artículos, incluida una selección en formato móvil. Sin fallos de decodificación, errores JavaScript ni solicitudes HTTP externas durante esa prueba.
+
+La política del navegador de prueba bloqueó la navegación por URL local/servidor, por lo que la carga del paquete por HTTP o file:// no pudo probarse directamente. No se ha desplegado en GitHub Pages. El mapa externo, si el visitante lo activa voluntariamente, depende de Internet.

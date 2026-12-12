@@ -1,4 +1,4 @@
-LuxuryPetlandia V1.2 — prototipo de presentación
+LuxuryPetlandia V1.2.1 — prototipo de presentación
 
 Abrir index.html desde la carpeta descomprimida, conservando assets/ junto al HTML. Para GitHub Pages subir TODOS los archivos y carpetas a la raíz del repositorio (incluido .nojekyll) y publicar main / root. No necesita compilación ni servidor para el recorrido simulado.
 
@@ -7,3 +7,5 @@ Abrir index.html desde la carpeta descomprimida, conservando assets/ junto al HT
 Las imágenes del sitio están en assets/ en WebP; los iconos y mapa de muestra están en SVG. El mapa interactivo externo solo se solicita si se activa expresamente. Los enlaces a fuentes comerciales, legales y mapa pueden necesitar conexión.
 
 Los datos de contacto, opiniones, precios, stock y condiciones son ficticios. El pago, envío y contacto son simulados. Las políticas legales son modelos provisionales; revisar antes de uso comercial.
+
+V1.2.1: sustituido únicamente el retrato de Nicole por la ilustración exacta seleccionada en la referencia; aislada de la composición original y sin el texto del boceto.

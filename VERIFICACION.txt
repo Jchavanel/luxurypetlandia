@@ -5,3 +5,5 @@ V1.2 — comprobaciones
 Prueba Chromium de la vista autónoma con exactamente los mismos recursos incorporados: 404 comprobaciones de imágenes en inicio, catálogo, las 18 fichas y galerías, carrito, envío/pago, sobre nosotros, contacto, FAQ, políticas, blog y artículos, incluida una selección en formato móvil. Sin fallos de decodificación, errores JavaScript ni solicitudes HTTP externas durante esa prueba.
 
 La política del navegador de prueba bloqueó la navegación por URL local/servidor, por lo que la carga del paquete por HTTP o file:// no pudo probarse directamente. No se ha desplegado en GitHub Pages. El mapa externo, si el visitante lo activa voluntariamente, depende de Internet.
+
+V1.2.1: las 42 imágenes WebP se han decodificado correctamente tras sustituir el avatar. Se conserva la ruta del recurso original y se actualiza la vista autónoma. La prueba Chromium de arriba corresponde a V1.2, no a una nueva ejecución de V1.2.1.
